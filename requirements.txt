@@ -1,0 +1,9 @@
+scrapy >= 2.13, < 2.14
+pillow >= 11.3, < 11.4
+deepface < 0.1
+tf-keras >= 2.20, < 20.21
+requests >= 2.32, < 2.33
+chromadb >= 1.1, < 1.2
+apache-airflow-task-sdk >= 1.1, < 1.2
+lxml >= 6.0, < 6.1
+beautifulsoup4 >= 4.14, < 4.15
