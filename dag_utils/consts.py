@@ -1,0 +1,5 @@
+IMAGE_STORE_PATH: str = "/opt/airflow/image_store"
+FORMATTED_IMAGES_PATH: str = f"{IMAGE_STORE_PATH}/formatted_images"
+WEBSITE_TO_CRAWL: str = "https://books.toscrape.com/"
+IMAGE_TO_FIND_DIRECTORY: str = "/opt/airflow/images"
+IMAGE_TO_FIND: str = "Edwin_Booth_Hamlet_1870.jpg"
